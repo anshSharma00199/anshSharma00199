@@ -1,1 +1,109 @@
 
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="248"
+     viewBox="0 0 1200 248"
+     role="img"
+     aria-label="Programming language statistics">
+
+  <rect width="1200" height="248" rx="14"
+        fill="#ffffff" stroke="#d1d9e0"/>
+
+  <text x="64" y="48"
+        font-family="monospace" font-size="12"
+        letter-spacing="1.5" fill="#59636e">
+    STRATA · LANGUAGES BY BYTES ACROSS PUBLIC REPOS
+  </text>
+
+  <!-- Language strata -->
+  <path d="M64 78
+           C180 72 260 88 360 82
+           S560 72 660 78
+           S800 70 856 75
+           L856 142
+           C740 148 650 137 540 145
+           S330 138 220 145
+           S100 142 64 147 Z"
+        fill="#1f2328" opacity=".95"/>
+
+  <path d="M64 147
+           C180 140 260 145 360 137
+           S560 146 660 145
+           S800 139 856 143
+           L856 177
+           C740 173 650 169 540 168
+           S330 180 220 176
+           S100 174 64 172 Z"
+        fill="#1f2328" opacity=".72"/>
+
+  <path d="M64 172
+           C180 178 260 172 360 168
+           S560 168 660 170
+           S800 179 856 177
+           L856 198
+           C740 197 650 200 540 200
+           S330 198 220 199
+           S100 198 64 198 Z"
+        fill="#1f2328" opacity=".52"/>
+
+  <path d="M64 198
+           C180 197 260 200 360 205
+           S560 205 660 207
+           S800 204 856 206
+           L856 212 L64 212 Z"
+        fill="#1f2328" opacity=".24"/>
+
+  <!-- Strata outlines -->
+  <path d="M64 78 C180 72 260 88 360 82 S560 72 660 78 S800 70 856 75"
+        fill="none" stroke="#ffffff" stroke-width="1.5"/>
+
+  <path d="M64 147 C180 140 260 145 360 137 S560 146 660 145 S800 139 856 143"
+        fill="none" stroke="#ffffff" stroke-width="1.5"/>
+
+  <path d="M64 172 C180 178 260 172 360 168 S560 168 660 170 S800 179 856 177"
+        fill="none" stroke="#ffffff" stroke-width="1.5"/>
+
+  <path d="M64 198 C180 197 260 200 360 205 S560 205 660 207 S800 204 856 206"
+        fill="none" stroke="#ffffff" stroke-width="1.5"/>
+
+  <!-- Labels -->
+  <g font-family="Arial, Helvetica, sans-serif"
+     font-size="15" fill="#1f2328">
+
+    <path d="M864 108 L890 88 L900 88"
+          fill="none" stroke="#d1d9e0"/>
+    <text x="908" y="93">Python</text>
+    <text x="1136" y="93" text-anchor="end"
+          font-family="monospace" font-size="13"
+          fill="#59636e">69%</text>
+
+    <path d="M864 159 L890 117 L900 117"
+          fill="none" stroke="#d1d9e0"/>
+    <text x="908" y="122">TypeScript</text>
+    <text x="1136" y="122" text-anchor="end"
+          font-family="monospace" font-size="13"
+          fill="#59636e">15%</text>
+
+    <path d="M864 187 L890 146 L900 146"
+          fill="none" stroke="#d1d9e0"/>
+    <text x="908" y="151">JavaScript</text>
+    <text x="1136" y="151" text-anchor="end"
+          font-family="monospace" font-size="13"
+          fill="#59636e">14%</text>
+
+    <path d="M864 202 L890 175 L900 175"
+          fill="none" stroke="#d1d9e0"/>
+    <text x="908" y="180">CSS</text>
+    <text x="1136" y="180" text-anchor="end"
+          font-family="monospace" font-size="13"
+          fill="#59636e">&lt;1%</text>
+
+    <path d="M864 209 L890 204 L900 204"
+          fill="none" stroke="#d1d9e0"/>
+    <text x="908" y="209">HTML</text>
+    <text x="1136" y="209" text-anchor="end"
+          font-family="monospace" font-size="13"
+          fill="#59636e">&lt;1%</text>
+
+  </g>
+</svg>
+
