@@ -22,15 +22,12 @@
 
 #### Stack
 
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)"
-          srcset="./assets/language-strata-dark.svg">
-  <source media="(prefers-color-scheme: light)"
-          srcset="./assets/language-strata-light.svg">
-  <img src="./assets/language-strata-light.svg"
-       alt="Programming language statistics"
-       width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pulsar-strata-dark.svg">
+  <img alt="Language mix drawn as strata: Python 69%, TypeScript 15%, JavaScript 14%, CSS 1%, HTML 1%." src="./assets/pulsar-strata-light.svg" width="100%">
 </picture>
+</p>
 
 
 <details>
